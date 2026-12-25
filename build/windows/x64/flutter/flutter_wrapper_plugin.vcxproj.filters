@@ -1,25 +1,25 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <ClCompile Include="C:\projects\AI_model\windows\flutter\ephemeral\cpp_client_wrapper\core_implementations.cc">
+    <ClCompile Include="D:\projects\AI_model\windows\flutter\ephemeral\cpp_client_wrapper\core_implementations.cc">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\projects\AI_model\windows\flutter\ephemeral\cpp_client_wrapper\standard_codec.cc">
+    <ClCompile Include="D:\projects\AI_model\windows\flutter\ephemeral\cpp_client_wrapper\standard_codec.cc">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\projects\AI_model\windows\flutter\ephemeral\cpp_client_wrapper\plugin_registrar.cc">
+    <ClCompile Include="D:\projects\AI_model\windows\flutter\ephemeral\cpp_client_wrapper\plugin_registrar.cc">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\projects\AI_model\windows\flutter\CMakeLists.txt" />
+    <CustomBuild Include="D:\projects\AI_model\windows\flutter\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="CMake Rules">
-      <UniqueIdentifier>{8CBB4780-0E46-3F70-8CE1-5E5AFC473A06}</UniqueIdentifier>
+      <UniqueIdentifier>{20CFB420-7DD0-31DB-8463-38A605504401}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source Files">
-      <UniqueIdentifier>{38611597-74F4-31A2-B440-CB4C0C4427F0}</UniqueIdentifier>
+      <UniqueIdentifier>{5213640E-A5E0-3210-9852-90D9DF020ADE}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

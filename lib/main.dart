@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'core/app_theme.dart';
-import 'screens/welcome_screen.dart';
+import 'screens/splash_screen.dart';
 
 void main() {
   runApp(const HealthAssistantApp());
@@ -16,7 +16,7 @@ class HealthAssistantApp extends StatelessWidget {
       title: 'Health Assistant',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light,
-      home: const WelcomeScreen(),
+      home: const SplashScreen(),
     );
   }
 }
